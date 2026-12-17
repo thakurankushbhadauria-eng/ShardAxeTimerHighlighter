@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shard_axe_timer_highlighter",
+  "version": "${version}",
+  "name": "Shard Axe Timer Highlighter",
+  "description": "Highlights DonutSMP Shard Sell Axe self-destruct timers by remaining time.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.ankush.shardtimer.ShardTimerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
